@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>ServyLink – Trouvez le bon prestataire en un clic</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="nav__logo">Servy<span>Link</span></div>
+    <nav class="nav__links">
+      <a href="#how">Comment ça marche</a>
+      <a href="#providers">Prestataires</a>
+      <a href="#testimonials">Avis</a>
+      <a href="#contact" class="nav__cta">Devenir prestataire</a>
+    </nav>
+    <button class="nav__burger" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__background-orbit"></div>
+      <div class="hero__content">
+        <div class="hero__text reveal">
+          <h1>
+            La plateforme qui relie
+            <span>vos clients</span>
+            aux <span>meilleurs prestataires</span>.
+          </h1>
+          <p>
+            RomyConnect centralise vos services, permet à vos clients de comparer les profils,
+            de choisir la bonne personne et de réserver en quelques secondes.
+          </p>
+          <div class="hero__actions">
+            <a href="#providers" class="btn btn--primary">Découvrir les prestataires</a>
+            <a href="#how" class="btn btn--ghost">Voir comment ça marche</a>
+          </div>
+          <div class="hero__stats">
+            <div class="stat">
+              <span class="stat__number">+480</span>
+              <span class="stat__label">Prestataires inscrits</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">4,9★</span>
+              <span class="stat__label">Satisfaction moyenne</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">24h</span>
+              <span class="stat__label">Temps moyen de mise en relation</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__card reveal">
+          <div class="card">
+            <div class="card__header">
+              <span class="badge badge--pill">Recherche en direct</span>
+              <h2>Je cherche un prestataire</h2>
+              <p>Décrivez votre besoin et recevez instantanément une sélection ciblée.</p>
+            </div>
+
+            <form class="card__form" onsubmit="event.preventDefault(); openDemoModal();">
+              <label class="field">
+                <span>Type de prestation</span>
+                <div class="field__fake-select">
+                  <span id="select-label">Coaching, design, bien-être...</span>
+                  <span class="caret">▾</span>
+                </div>
+              </label>
+              <label class="field">
+                <span>Ville / à distance</span>
+                <input type="text" placeholder="Paris, Lyon, en ligne..." required />
+              </label>
+              <label class="field field--range">
+                <span>Budget max.</span>
+                <div class="range-wrapper">
+                  <input type="range" min="100" max="1000" value="500" id="budget-range" />
+                  <span id="budget-label">500 €</span>
+                </div>
+              </label>
+              <button class="btn btn--primary btn--full">
+                Voir les profils recommandés
+              </button>
+              <p class="card__hint">Aucun engagement – vous choisissez qui vous contactez.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how">
+      <div class="section__header reveal">
+        <h2>Un parcours simple, pensé pour convertir vos visiteurs en clients.</h2>
+        <p>
+          De la recherche au paiement, chaque étape est optimisée pour rassurer vos utilisateurs
+          et faciliter la prise de décision.
+        </p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <div class="step__number">1</div>
+          <h3>Le client décrit son besoin</h3>
+          <p>
+            Formulaire guidé ultra simple, avec suggestions intelligentes pour limiter l’abandon.
+          </p>
+        </article>
+        <article class="step reveal">
+          <div class="step__number">2</div>
+          <h3>Les meilleurs profils sont proposés</h3>
+          <p>
+            Affichage dynamique des prestataires les plus pertinents, triés par note, proximité
+            et disponibilité.
+          </p>
+        </article>
+        <article class="step reveal">
+          <div class="step__number">3</div>
+          <h3>Le client choisit et réserve</h3>
+          <p>
+            Messages, prise de rendez-vous ou paiement en ligne – tout est centralisé sur votre site.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROVIDERS GRID -->
+    <section class="section section--dark" id="providers">
+      <div class="section__header reveal">
+        <h2>Exemples de fiches prestataire.</h2>
+        <p>Chaque prestataire dispose de sa propre page, personnalisable depuis votre interface admin.</p>
+      </div>
+
+      <div class="providers-grid">
+        <article class="provider-card reveal">
+          <div class="provider-card__avatar provider-card__avatar--gradient1">AR</div>
+          <div class="provider-card__body">
+            <h3>Amina Rodrigues</h3>
+            <p class="provider-card__tagline">Coach business & carrière</p>
+            <div class="provider-card__meta">
+              <span>4,9★ (122 avis)</span>
+              <span>Paris • À distance</span>
+            </div>
+            <p class="provider-card__excerpt">
+              Aide les entrepreneurs à structurer leurs offres et à augmenter leurs revenus en 3 mois.
+            </p>
+            <button class="btn btn--ghost btn--small">Voir le profil</button>
+          </div>
+        </article>
+
+        <article class="provider-card reveal">
+          <div class="provider-card__avatar provider-card__avatar--gradient2">DS</div>
+          <div class="provider-card__body">
+            <h3>Design Studio Nova</h3>
+            <p class="provider-card__tagline">Identité visuelle & sites web</p>
+            <div class="provider-card__meta">
+              <span>4,8★ (86 avis)</span>
+              <span>Lyon • À distance</span>
+            </div>
+            <p class="provider-card__excerpt">
+              Studio créatif spécialisé dans les marques modernes, minimalistes et très visuelles.
+            </p>
+            <button class="btn btn--ghost btn--small">Voir le profil</button>
+          </div>
+        </article>
+
+        <article class="provider-card reveal">
+          <div class="provider-card__avatar provider-card__avatar--gradient3">MB</div>
+          <div class="provider-card__body">
+            <h3>Marie Belleforme</h3>
+            <p class="provider-card__tagline">Esthéticienne & bien-être</p>
+            <div class="provider-card__meta">
+              <span>5,0★ (54 avis)</span>
+              <span>Toulouse • À domicile</span>
+            </div>
+            <p class="provider-card__excerpt">
+              Soins à domicile et accompagnement bien-être, pour des moments de détente sur mesure.
+            </p>
+            <button class="btn btn--ghost btn--small">Voir le profil</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" id="testimonials">
+      <div class="section__header reveal">
+        <h2>Une expérience fluide, côté clients comme côté prestataires.</h2>
+      </div>
+
+      <div class="testimonials">
+        <article class="testimonial reveal">
+          <p class="testimonial__text">
+            “Depuis que nous utilisons cette plateforme, 70 % de nos demandes passent par le site.
+            Les clients comparent les prestataires en confiance et réservent beaucoup plus vite.”
+          </p>
+          <p class="testimonial__author">— Julien, fondateur d’un réseau de freelances</p>
+        </article>
+        <article class="testimonial reveal">
+          <p class="testimonial__text">
+            “En quelques clics, je mets mon profil à jour et je reçois des demandes très qualifiées.
+            L’interface admin est simple, je gère tout sans aide technique.”
+          </p>
+          <p class="testimonial__author">— Sarah, photographe indépendante</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT / CTA -->
+    <section class="section section--accent" id="contact">
+      <div class="section__header reveal">
+        <h2>Vous souhaitez une plateforme de mise en relation pour votre activité&nbsp;?</h2>
+        <p>
+          Interface administrateur complète, design 100 % personnalisable et parcours utilisateur pensé pour la confiance.
+        </p>
+      </div>
+      <div class="contact-grid">
+        <form class="contact-form reveal" onsubmit="event.preventDefault(); openDemoModal();">
+          <label class="field">
+            <span>Votre nom</span>
+            <input type="text" placeholder="Antoine Dupont" required />
+          </label>
+          <label class="field">
+            <span>Votre e-mail</span>
+            <input type="email" placeholder="vous@example.com" required />
+          </label>
+          <label class="field">
+            <span>Décrivez brièvement votre projet</span>
+            <textarea rows="4" placeholder="Plateforme de mise en relation, type de prestations, cible..."></textarea>
+          </label>
+          <button class="btn btn--primary btn--full">
+            Parler de mon projet
+          </button>
+          <p class="contact__hint">
+            Exemple de formulaire de contact : les champs, textes et étapes pourront être adaptés à vos besoins.
+          </p>
+        </form>
+
+        <div class="contact-highlight reveal">
+          <h3>Ce que vous obtenez concrètement</h3>
+          <ul>
+            <li>Un design premium, pensé pour inspirer confiance.</li>
+            <li>Une page administrateur pour modifier textes, couleurs, sections.</li>
+            <li>Une base solide pour ajouter réservation et paiement en ligne.</li>
+            <li>Un site rapide, responsive et optimisé pour le SEO.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Prototype d’interface créé à titre d’exemple – tous les éléments sont personnalisables.</p>
+  </footer>
+
+  <div class="modal" id="demo-modal" aria-hidden="true">
+    <div class="modal__backdrop" onclick="closeDemoModal()"></div>
+    <div class="modal__content">
+      <button class="modal__close" onclick="closeDemoModal()" aria-label="Fermer">×</button>
+      <h2>Fenêtre de démo</h2>
+      <p>
+        Dans un vrai projet client, ce bouton pourrait ouvrir une page de prévisualisation,
+        un tunnel de réservation ou un récapitulatif détaillé.
+      </p>
+      <p>
+        Ici, il illustre simplement le type d’interaction fluide que vos futurs utilisateurs
+        pourraient avoir sur la plateforme.
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
